@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4b3024" />
+    <meta name="description" content="제주 한림읍 맛집 가이드" />
+    <title>한림읍 맛집 | 제주 동네 가이드</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">@theme { --font-sans: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }</style>
+    <style>
+      html.motion-ready [data-reveal] {
+        opacity: 0;
+        transform: translateY(1rem);
+        transition: opacity 650ms ease, transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      html.motion-ready [data-reveal].is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      html.motion-ready [data-reveal]:nth-child(2) { transition-delay: 90ms; }
+      html.motion-ready [data-reveal]:nth-child(3) { transition-delay: 180ms; }
+      html.motion-ready [data-reveal]:nth-child(4) { transition-delay: 270ms; }
+      @media (prefers-reduced-motion: reduce) {
+        html.motion-ready [data-reveal] {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-[#f5efe5] font-sans text-[#35251d] antialiased">
+    <header class="relative z-20 mx-auto max-w-6xl px-6 py-5 sm:px-10">
+      <div class="flex items-center justify-between gap-4">
+        <a href="index.html" class="shrink-0 text-sm font-bold tracking-[0.18em]">JEJU <span class="text-[#a87852]">/</span> GUIDE</a>
+        <button type="button" class="inline-flex size-11 items-center justify-center rounded-xl border border-[#d8c8b5] bg-[#fffdf9] text-[#4b3024] transition hover:bg-[#f1e7da] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#805637] sm:hidden" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+          <svg data-menu-open-icon viewBox="0 0 24 24" fill="none" class="size-5" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+          <svg data-menu-close-icon viewBox="0 0 24 24" fill="none" class="hidden size-5" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke-linecap="round"/></svg>
+        </button>
+        <nav id="site-nav" aria-label="주요 메뉴" class="absolute inset-x-6 top-full hidden flex-col gap-2 rounded-2xl border border-[#e1d4c3] bg-[#fffdf9] p-3 shadow-[0_12px_30px_-16px_rgba(65,42,27,0.45)] sm:static sm:flex sm:flex-row sm:items-center sm:gap-1 sm:border-0 sm:bg-transparent sm:p-0 sm:shadow-none">
+          <a href="index.html" class="rounded-full px-4 py-2 text-[#654a38] transition hover:bg-[#f1e7da] hover:text-[#4b3024]">홈</a>
+          <a href="food.html" aria-current="page" class="rounded-full bg-[#4b3024] px-4 py-2 font-semibold text-[#fffaf2] shadow-sm">맛집</a>
+          <a href="places.html" class="rounded-full px-4 py-2 text-[#654a38] transition hover:bg-[#f1e7da] hover:text-[#4b3024]">명소</a>
+          <a href="course.html" class="rounded-full px-4 py-2 text-[#654a38] transition hover:bg-[#f1e7da] hover:text-[#4b3024]">하루 코스</a>
+        </nav>
+      </div>
+    </header>
+    <main class="mx-auto max-w-6xl px-6 pb-20 sm:px-10">
+      <section class="relative isolate overflow-hidden rounded-[2rem] bg-[#4b3024] px-7 py-12 text-[#fffaf2] shadow-[0_24px_60px_-30px_rgba(58,35,22,0.65)] sm:px-14 sm:py-16">
+        <div aria-hidden="true" class="absolute -right-20 -top-28 -z-10 size-96 rounded-full border border-[#a87852]/30"></div>
+        <p class="mb-4 text-xs font-semibold tracking-[0.28em] text-[#d5b894]">TASTE OF HALLIM</p>
+        <h1 class="text-5xl font-semibold tracking-[-0.07em] sm:text-7xl">한림읍 맛집<span class="text-[#d5a874]">.</span></h1>
+        <p class="mt-5 max-w-xl text-base leading-8 text-[#f0e4d5]">가게 정보와 메뉴를 확인한 뒤 채워 넣을 자리예요.</p>
+      </section>
+
+      <section class="mt-12" aria-label="맛집 목록">
+        <div class="mb-6 flex items-end justify-between">
+          <div><p class="mb-2 text-xs font-semibold tracking-[0.2em] text-[#805637]">PLACES TO EAT</p><h2 class="text-2xl font-semibold tracking-tight sm:text-3xl">한 끼를 위한 메모</h2></div>
+          <span class="hidden text-xs text-[#705843] sm:block">방문 전 영업 정보 확인 권장</span>
+        </div>
+        <div class="grid gap-5 md:grid-cols-2">
+          <article data-reveal class="rounded-2xl border border-[#e1d4c3] bg-[#fffdf9] p-6 shadow-[0_8px_24px_-14px_rgba(65,42,27,0.35)] transition duration-300 ease-out hover:-translate-y-1.5 hover:border-[#b99673] hover:shadow-[0_18px_34px_-16px_rgba(65,42,27,0.42)]">
+            <div class="flex items-start justify-between gap-4"><h3 class="text-xl font-semibold">바당길</h3><span class="shrink-0 rounded-full bg-[#f1e7da] px-3 py-1 text-xs font-semibold text-[#654a38]">한림읍</span></div>
+            <dl class="mt-6 space-y-4 text-sm">
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">대표 메뉴</dt><dd class="mt-1.5 leading-6 text-[#4b382b]">톳칼국수, 보말칼국수, 전복뚝배기</dd></div>
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">한 줄 소개</dt><dd class="mt-1.5 leading-6 text-[#4b382b]">톳과 보말을 활용한 칼국수와 죽 메뉴를 맛볼 수 있는 식당입니다.</dd></div>
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">주소</dt><dd class="mt-1.5 leading-6 text-[#4b382b]">제주시 한림읍 한림서길 18</dd></div>
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">출처</dt><dd class="mt-1.5"><a class="font-medium text-[#654a38] underline decoration-[#b99673] underline-offset-2 hover:text-[#9a6945]" href="https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000014918" target="_blank" rel="noopener noreferrer">비짓제주 · 바당길</a></dd></div>
+            </dl>
+          </article>
+          <article data-reveal class="rounded-2xl border border-[#e1d4c3] bg-[#fffdf9] p-6 shadow-[0_8px_24px_-14px_rgba(65,42,27,0.35)] transition duration-300 ease-out hover:-translate-y-1.5 hover:border-[#b99673] hover:shadow-[0_18px_34px_-16px_rgba(65,42,27,0.42)]">
+            <div class="flex items-start justify-between gap-4"><h3 class="text-xl font-semibold">비올레제주</h3><span class="shrink-0 rounded-full bg-[#f1e7da] px-3 py-1 text-xs font-semibold text-[#654a38]">한림읍</span></div>
+            <dl class="mt-6 space-y-4 text-sm">
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">대표 메뉴</dt><dd class="mt-1.5 leading-6 text-[#4b382b]">수제 허브 돈가스, 로제 크림 파스타</dd></div>
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">한 줄 소개</dt><dd class="mt-1.5 leading-6 text-[#4b382b]">직접 만든 소스를 곁들인 돈가스와 파스타를 내는 레스카페입니다.</dd></div>
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">주소</dt><dd class="mt-1.5 leading-6 text-[#4b382b]">제주시 한림읍 한림로 510</dd></div>
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">출처</dt><dd class="mt-1.5"><a class="font-medium text-[#654a38] underline decoration-[#b99673] underline-offset-2 hover:text-[#9a6945]" href="https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000022373" target="_blank" rel="noopener noreferrer">비짓제주 · 비올레제주</a></dd></div>
+            </dl>
+          </article>
+          <article data-reveal class="rounded-2xl border border-[#e1d4c3] bg-[#fffdf9] p-6 shadow-[0_8px_24px_-14px_rgba(65,42,27,0.35)] transition duration-300 ease-out hover:-translate-y-1.5 hover:border-[#b99673] hover:shadow-[0_18px_34px_-16px_rgba(65,42,27,0.42)]">
+            <div class="flex items-start justify-between gap-4"><h3 class="text-xl font-semibold">만민식당</h3><span class="shrink-0 rounded-full bg-[#f1e7da] px-3 py-1 text-xs font-semibold text-[#654a38]">한림읍</span></div>
+            <dl class="mt-6 space-y-4 text-sm">
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">대표 메뉴</dt><dd class="mt-1.5 leading-6 text-[#4b382b]">갈치조림, 해물탕, 전복죽</dd></div>
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">한 줄 소개</dt><dd class="mt-1.5 leading-6 text-[#4b382b]">생선과 해산물 요리를 중심으로 한 끼 식사를 할 수 있는 한식당입니다.</dd></div>
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">주소</dt><dd class="mt-1.5 leading-6 text-[#4b382b]">제주시 한림읍 중산간서로 4618-1</dd></div>
+              <div class="border-t border-[#eee5da] pt-4"><dt class="text-xs font-semibold text-[#805637]">출처</dt><dd class="mt-1.5"><a class="font-medium text-[#654a38] underline decoration-[#b99673] underline-offset-2 hover:text-[#9a6945]" href="https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000020116" target="_blank" rel="noopener noreferrer">비짓제주 · 만민식당</a></dd></div>
+            </dl>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="border-t border-[#ddcebc]"><div class="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-6 text-xs text-[#654a38] sm:flex-row sm:items-center sm:justify-between sm:px-10"><span>제주특별자치도 제주시 한림읍</span><span>방문 전 운영 정보 확인이 필요합니다.</span></div></footer>
+<script>
+      const menuButton = document.querySelector("[data-menu-toggle]");
+      const siteNav = document.getElementById("site-nav");
+      const openIcon = document.querySelector("[data-menu-open-icon]");
+      const closeIcon = document.querySelector("[data-menu-close-icon]");
+      menuButton.addEventListener("click", () => {
+        const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", String(!isExpanded));
+        menuButton.setAttribute("aria-label", isExpanded ? "메뉴 열기" : "메뉴 닫기");
+        siteNav.classList.toggle("hidden", isExpanded);
+        openIcon.classList.toggle("hidden", !isExpanded);
+        closeIcon.classList.toggle("hidden", isExpanded);
+      });
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "메뉴 열기");
+          siteNav.classList.add("hidden");
+          openIcon.classList.remove("hidden");
+          closeIcon.classList.add("hidden");
+        }
+      });
+    </script>
+<script>
+      (() => {
+        const targets = document.querySelectorAll("[data-reveal]");
+        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (reduceMotion || !("IntersectionObserver" in window) || targets.length === 0) return;
+
+        const page = document.documentElement;
+        try {
+          const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.12, rootMargin: "0px 0px -24px 0px" });
+
+          page.classList.add("motion-ready");
+          targets.forEach((target) => observer.observe(target));
+        } catch {
+          page.classList.remove("motion-ready");
+          targets.forEach((target) => target.classList.add("is-visible"));
+        }
+      })();
+    </script>
+  </body>
+</html>

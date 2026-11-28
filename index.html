@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4b3024" />
+    <meta name="description" content="제주 제주시 한림읍을 처음 방문하는 사람을 위한 동네 가이드" />
+    <title>한림읍 동네 가이드 | 제주</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      }
+    </style>
+    <style>
+      html.motion-ready [data-reveal] {
+        opacity: 0;
+        transform: translateY(1rem);
+        transition: opacity 650ms ease, transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      html.motion-ready [data-reveal].is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      html.motion-ready [data-reveal]:nth-child(2) { transition-delay: 90ms; }
+      html.motion-ready [data-reveal]:nth-child(3) { transition-delay: 180ms; }
+      html.motion-ready [data-reveal]:nth-child(4) { transition-delay: 270ms; }
+      @media (prefers-reduced-motion: reduce) {
+        html.motion-ready [data-reveal] {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-[#f5efe5] font-sans text-[#35251d] antialiased">
+    <header class="relative z-20 mx-auto max-w-6xl px-6 py-5 sm:px-10">
+      <div class="flex items-center justify-between gap-4">
+        <a href="index.html" class="shrink-0 text-sm font-bold tracking-[0.18em]">JEJU <span class="text-[#a87852]">/</span> GUIDE</a>
+        <button type="button" class="inline-flex size-11 items-center justify-center rounded-xl border border-[#d8c8b5] bg-[#fffdf9] text-[#4b3024] transition hover:bg-[#f1e7da] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#805637] sm:hidden" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+          <svg data-menu-open-icon viewBox="0 0 24 24" fill="none" class="size-5" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+          <svg data-menu-close-icon viewBox="0 0 24 24" fill="none" class="hidden size-5" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke-linecap="round"/></svg>
+        </button>
+        <nav id="site-nav" aria-label="주요 메뉴" class="absolute inset-x-6 top-full hidden flex-col gap-2 rounded-2xl border border-[#e1d4c3] bg-[#fffdf9] p-3 shadow-[0_12px_30px_-16px_rgba(65,42,27,0.45)] sm:static sm:flex sm:flex-row sm:items-center sm:gap-1 sm:border-0 sm:bg-transparent sm:p-0 sm:shadow-none">
+          <a href="index.html" aria-current="page" class="rounded-full bg-[#4b3024] px-4 py-2 font-semibold text-[#fffaf2] shadow-sm">홈</a>
+          <a href="food.html" class="rounded-full px-4 py-2 text-[#654a38] transition hover:bg-[#f1e7da] hover:text-[#4b3024]">맛집</a>
+          <a href="places.html" class="rounded-full px-4 py-2 text-[#654a38] transition hover:bg-[#f1e7da] hover:text-[#4b3024]">명소</a>
+          <a href="course.html" class="rounded-full px-4 py-2 text-[#654a38] transition hover:bg-[#f1e7da] hover:text-[#4b3024]">하루 코스</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="mx-auto max-w-6xl px-6 pb-20 sm:px-10">
+      <section class="relative isolate overflow-hidden rounded-[2rem] bg-[#4b3024] px-7 py-12 text-[#fffaf2] shadow-[0_24px_60px_-30px_rgba(58,35,22,0.65)] sm:px-14 sm:py-20">
+        <div aria-hidden="true" class="absolute -right-20 -top-28 -z-10 size-96 rounded-full border border-[#a87852]/30"></div>
+        <div aria-hidden="true" class="absolute -right-4 -top-12 -z-10 size-64 rounded-full border border-[#a87852]/25"></div>
+        <p class="mb-5 text-xs font-semibold tracking-[0.28em] text-[#d5b894]">JEJU · SOUTH KOREA</p>
+        <h1 class="text-6xl font-semibold tracking-[-0.07em] sm:text-8xl">한림읍<span class="text-[#d5a874]">.</span></h1>
+        <p class="mt-6 max-w-xl text-base leading-8 text-[#f0e4d5] sm:text-lg">제주의 서쪽, 한림읍을 천천히 알아가는 첫걸음.<br class="hidden sm:block" />아직 확인이 필요한 정보는 솔직하게 표시해 두었어요.</p>
+      </section>
+
+      <section aria-label="한림읍 대표 이미지" class="mt-8 sm:mt-10">
+        <figure class="overflow-hidden rounded-2xl border border-[#c6ad91] bg-[#e8dccb] shadow-[0_12px_30px_-18px_rgba(65,42,27,0.4)]">
+          <img src="images/hyeopjae-beach.jpg" alt="한림읍 협재해수욕장의 모래사장과 바다" class="block h-auto w-full" />
+          <figcaption class="flex flex-wrap gap-x-2 gap-y-1 px-4 py-3 text-xs leading-5 text-[#4b382b] sm:px-5">
+            <span>사진: Naturehead</span><span aria-hidden="true">·</span>
+            <a class="underline decoration-[#b99673] underline-offset-2 hover:text-[#805637]" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a><span aria-hidden="true">·</span>
+            <a class="underline decoration-[#b99673] underline-offset-2 hover:text-[#805637]" href="https://upload.wikimedia.org/wikipedia/commons/c/c7/Hyeopjae_Beach.jpg" target="_blank" rel="noopener noreferrer">원본 이미지</a><span aria-hidden="true">·</span>
+            <a class="underline decoration-[#b99673] underline-offset-2 hover:text-[#805637]" href="https://commons.wikimedia.org/wiki/File:Hyeopjae_Beach.jpg" target="_blank" rel="noopener noreferrer">Commons 출처</a>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="mt-16 sm:mt-20" aria-labelledby="explore-title">
+        <div class="mb-6 flex items-end justify-between">
+          <div>
+            <p class="mb-2 text-xs font-semibold tracking-[0.2em] text-[#805637]">EXPLORE HALLIM</p>
+            <h2 id="explore-title" class="text-2xl font-semibold tracking-tight sm:text-3xl">어디부터 둘러볼까요?</h2>
+          </div>
+          <span class="hidden text-xs text-[#705843] sm:block">정보 업데이트 예정</span>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-3">
+          <a href="food.html" data-reveal class="group rounded-2xl border border-[#e1d4c3] bg-[#fffdf9] p-6 shadow-[0_8px_24px_-14px_rgba(65,42,27,0.35)] transition duration-300 ease-out hover:-translate-y-1.5 hover:border-[#b99673] hover:bg-white hover:shadow-[0_18px_34px_-16px_rgba(65,42,27,0.42)]">
+            <div class="mb-10 flex items-center justify-between">
+              <span class="flex size-10 items-center justify-center rounded-full bg-[#f1e7da] text-[#805637]">
+                <svg viewBox="0 0 24 24" fill="none" class="size-5" stroke="currentColor" stroke-width="1.5"><path d="M7 3v7m-3-7v4a3 3 0 0 0 6 0V3M7 10v11m10-18v18m0-18c2 2 3 4 3 7h-3"/></svg>
+              </span>
+              <span class="text-[#805637] transition group-hover:translate-x-1">↗</span>
+            </div>
+            <h3 id="food" class="text-xl font-semibold">맛집</h3>
+            <p class="mt-2 text-sm font-medium text-[#654a38]">확인 필요</p>
+          </a>
+
+          <a href="places.html" data-reveal class="group rounded-2xl border border-[#e1d4c3] bg-[#fffdf9] p-6 shadow-[0_8px_24px_-14px_rgba(65,42,27,0.35)] transition duration-300 ease-out hover:-translate-y-1.5 hover:border-[#b99673] hover:bg-white hover:shadow-[0_18px_34px_-16px_rgba(65,42,27,0.42)]">
+            <div class="mb-10 flex items-center justify-between">
+              <span class="flex size-10 items-center justify-center rounded-full bg-[#f1e7da] text-[#805637]">
+                <svg viewBox="0 0 24 24" fill="none" class="size-5" stroke="currentColor" stroke-width="1.5"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </span>
+              <span class="text-[#805637] transition group-hover:translate-x-1">↗</span>
+            </div>
+            <h3 id="spots" class="text-xl font-semibold">명소</h3>
+            <p class="mt-2 text-sm font-medium text-[#654a38]">확인 필요</p>
+          </a>
+
+          <a href="course.html" data-reveal class="group rounded-2xl border border-[#e1d4c3] bg-[#fffdf9] p-6 shadow-[0_8px_24px_-14px_rgba(65,42,27,0.35)] transition duration-300 ease-out hover:-translate-y-1.5 hover:border-[#b99673] hover:bg-white hover:shadow-[0_18px_34px_-16px_rgba(65,42,27,0.42)]">
+            <div class="mb-10 flex items-center justify-between">
+              <span class="flex size-10 items-center justify-center rounded-full bg-[#f1e7da] text-[#805637]">
+                <svg viewBox="0 0 24 24" fill="none" class="size-5" stroke="currentColor" stroke-width="1.5"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H11a4 4 0 0 0 4-4v-4a4 4 0 0 1 4-4"/></svg>
+              </span>
+              <span class="text-[#805637] transition group-hover:translate-x-1">↗</span>
+            </div>
+            <h3 id="course" class="text-xl font-semibold">하루 코스</h3>
+            <p class="mt-2 text-sm font-medium text-[#654a38]">확인 필요</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-[#ddcebc]">
+      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-6 text-xs text-[#654a38] sm:flex-row sm:items-center sm:justify-between sm:px-10">
+        <span>제주특별자치도 제주시 한림읍</span>
+        <span>방문 전 운영 정보 확인이 필요합니다.</span>
+      </div>
+    </footer>
+<script>
+      const menuButton = document.querySelector("[data-menu-toggle]");
+      const siteNav = document.getElementById("site-nav");
+      const openIcon = document.querySelector("[data-menu-open-icon]");
+      const closeIcon = document.querySelector("[data-menu-close-icon]");
+      menuButton.addEventListener("click", () => {
+        const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", String(!isExpanded));
+        menuButton.setAttribute("aria-label", isExpanded ? "메뉴 열기" : "메뉴 닫기");
+        siteNav.classList.toggle("hidden", isExpanded);
+        openIcon.classList.toggle("hidden", !isExpanded);
+        closeIcon.classList.toggle("hidden", isExpanded);
+      });
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "메뉴 열기");
+          siteNav.classList.add("hidden");
+          openIcon.classList.remove("hidden");
+          closeIcon.classList.add("hidden");
+        }
+      });
+    </script>
+<script>
+      (() => {
+        const targets = document.querySelectorAll("[data-reveal]");
+        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (reduceMotion || !("IntersectionObserver" in window) || targets.length === 0) return;
+
+        const page = document.documentElement;
+        try {
+          const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.12, rootMargin: "0px 0px -24px 0px" });
+
+          page.classList.add("motion-ready");
+          targets.forEach((target) => observer.observe(target));
+        } catch {
+          page.classList.remove("motion-ready");
+          targets.forEach((target) => target.classList.add("is-visible"));
+        }
+      })();
+    </script>
+  </body>
+</html>
